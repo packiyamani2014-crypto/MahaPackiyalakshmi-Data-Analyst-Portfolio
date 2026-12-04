@@ -1,0 +1,136 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #071426;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+/* Navigation */
+nav {
+    background: #102A50;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38BDF8;
+}
+
+/* Sections */
+section {
+    padding: 60px 8%;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(135deg, #071426, #123B70);
+    min-height: 450px;
+}
+
+/* Headings */
+h1 {
+    font-size: 42px;
+    color: #60A5FA;
+}
+
+h2 {
+    color: #38BDF8;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #D1DDF0;
+}
+
+/* Skills and Projects */
+.card {
+    background: #102A50;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 15px;
+    border: 1px solid #24558A;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38BDF8;
+}
+
+/* Profile Photo */
+.profile-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38BDF8;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #2563EB;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #38BDF8;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 8%;
+}
+.hero-image {
+    flex: 0 0 35%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00aaff;
+    box-shadow: 0 0 20px #007bff;
+}
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 200px;
+        height: 200px;
+    }
+}
